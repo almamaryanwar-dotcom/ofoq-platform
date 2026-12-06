@@ -1,0 +1,45 @@
+{
+  "platform": "Ofoq Talent & Succession Platform",
+  "version": "0.1.0",
+  "organization_template": {
+    "sector": "Industrial & Manufacturing",
+    "departments": [
+      {
+        "id": "OPS-01",
+        "name": "Production & Milling Operations",
+        "critical_roles": [
+          {
+            "role_id": "ROLE-101",
+            "title": "Shift Operations Supervisor",
+            "vacancy_risk": "High",
+            "required_competencies": [
+              "Process Optimization",
+              "Safety & Quality Compliance",
+              "Team Leadership"
+            ],
+            "successors": [
+              {
+                "candidate_id": "EMP-204",
+                "readiness": "Ready Now",
+                "readiness_score": 92,
+                "development_plan": [
+                  "Cross-shift emergency response simulation",
+                  "Quarterly KPI review shadowing"
+                ]
+              },
+              {
+                "candidate_id": "EMP-319",
+                "readiness": "Ready in 1-2 Years",
+                "readiness_score": 78,
+                "development_plan": [
+                  "Advanced lean manufacturing certification",
+                  "6-month deputy supervisor rotation"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
